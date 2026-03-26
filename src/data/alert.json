@@ -1,0 +1,23 @@
+{
+  "alert_id": "ALT-INVEST-FP3",
+  "customer_id": "CUST-UK-050016",
+  "severity": "LOW",
+  "flagged_amount_gbp": 87083.37,
+  "verdict": "FALSE_POSITIVE",
+
+  "confidence": 0.85,
+  "confidence_label": "HIGH",
+
+  "investigation_summary": "Customer transactions match salary pattern.",
+
+  "key_evidence": [
+    {
+      "finding": "Salary transactions detected",
+      "transaction_ids": [
+        "TXN-2024-0001803",
+        "TXN-2024-0001812",
+        "TXN-2024-0001821"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "transaction_id": "TXN-2024-0001803",
+    "amount": 7916.67,
+    "date": "2024-01-26",
+    "counterparty": "Goldman Sachs"
+  },
+  {
+    "transaction_id": "TXN-2024-0001812",
+    "amount": 7916.67,
+    "date": "2024-02-26",
+    "counterparty": "Goldman Sachs"
+  },
+  {
+    "transaction_id": "TXN-2024-0001821",
+    "amount": 7916.67,
+    "date": "2024-03-27",
+    "counterparty": "Goldman Sachs"
+  },
+  {
+    "transaction_id": "TXN-2024-999999",
+    "amount": 200,
+    "date": "2024-03-10",
+    "counterparty": "Tesco"
+  }
+]
